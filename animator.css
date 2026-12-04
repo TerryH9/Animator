@@ -320,7 +320,7 @@ html, body { width: 100%; height: 100%; overflow: hidden; }
 /* The cells the player to move may choose, brighter under the mouse. */
 .ttt-cell.ttt-valid { background: #1e2540; cursor: pointer; }
 .ttt-cell.ttt-valid:hover { background: #34406a; }
-.ttt-cell.ttt-last { box-shadow: inset 0 0 0 2px #ffb86b; }
+.ttt-cell.ttt-last { box-shadow: inset 0 0 0 2px #2b5cd6; }
 .ttt-slot {
   width: 30%;
   height: 30%;
